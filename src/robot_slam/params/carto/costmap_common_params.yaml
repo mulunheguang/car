@@ -1,0 +1,14 @@
+obstacle_range: 0.5
+raytrace_range: 2.0
+
+footprint: [[-0.17, -0.15], [-0.17, 0.15], [0.18, 0.15], [0.18, -0.15]]
+ #[[-0.12, -0.12], [-0.12, 0.12], [0.12, 0.12], [0.12, -0.12]]
+#robot_radius: 0.015 #0.08
+ 
+
+inflation_radius: 5.0
+cost_scaling_factor: 10.0
+
+map_type: costmap
+observation_sources: scan
+scan: {sensor_frame: laser_link, data_type: LaserScan, topic: scan_filtered, marking: true, clearing: true}

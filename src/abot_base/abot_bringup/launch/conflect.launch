@@ -1,0 +1,3 @@
+<launch>
+  <node name="shoot" pkg="abot_bringup" type="conflect.py" output="screen"/>
+</launch>

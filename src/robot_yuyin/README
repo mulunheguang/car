@@ -1,0 +1,21 @@
+﻿README for Linux_ivw
+-----------------------
+
+bin：
+|-- resource（资源文件）
+	|-- fsa（语法文件）
+
+include：调用SDK所需头文件
+
+libs：（动态库文件）
+
+samples：
+|-- ivw_record_sample
+	|-- readme.txt（该sample运行流程）
+	|-- Makefile
+	|-- build.sh（编译脚本）
+	|-- ivw_record_sample.cpp（主程序文件）
+|-- ivw_sample
+	|-- readme.txt（该sample运行流程）
+	|-- build.sh（编译脚本）
+	|-- ivw_sample（主程序文件）

@@ -1,0 +1,20 @@
+<launch>
+  
+   <node pkg="move_base" type="move_base" respawn="false" name="move_base" output="screen">
+
+  <param name="base_global_planner" value="global_planner/GlobalPlanner"/>
+  <param name="base_local_planner" value="teb_local_planner/TebLocalPlannerROS"/>
+  <param name="planner_frequency" value="5" />
+  
+    <rosparam file="$(find robot_slam)/params/carto/costmap_common_params.yaml" command="load" ns="global_costmap" />
+    <rosparam file="$(find robot_slam)/params/carto/costmap_common_params.yaml" command="load" ns="local_costmap" />
+    <rosparam file="$(find robot_slam)/params/carto/global_planner_params.yaml" command="load" />
+    <rosparam file="$(find robot_slam)/params/carto/teb_local_planner_params.yaml" command="load" />
+    <rosparam file="$(find robot_slam)/params/carto/local_costmap_params.yaml" command="load" />
+    <rosparam file="$(find robot_slam)/params/carto/global_costmap_params.yaml" command="load" />
+    <rosparam file="$(find robot_slam)/params/carto/move_base_params.yaml" command="load" />
+    <!--remap from="/cmd_vel" to="/teb_cmd_vel" /-->
+  </node>
+
+
+</launch>

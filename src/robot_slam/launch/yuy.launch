@@ -1,0 +1,10 @@
+<launch>
+  <!-- 语音识别节点 -->
+  <node name="speech_recognition_node" pkg="robot_slam" type="speech_recognition_node.py" output="screen" />
+  
+  <!-- 语音合成节点 -->
+  <node name="tts_node" pkg="robot_slam" type="tts_node.py" output="screen" />
+  
+
+
+</launch>

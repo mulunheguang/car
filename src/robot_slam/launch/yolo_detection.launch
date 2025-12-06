@@ -1,0 +1,10 @@
+<launch>
+<param name="/yolo_detector/model_path" value="$(find robot_slam)/models/1019.onnx"/>
+<param name="/yolo_detector/confidence" value="0.02"/>
+<param name="/yolo_detector/show_img" value="true"/>
+<param name="/yolo_detector/image_topic" value="/usb_cam/image_raw"/>
+
+
+  <!-- 启动YOLO检测节点 -->
+  <node name="yolo_detector" pkg="robot_slam" type="yolo_detector.py" output="screen" launch-prefix="python3"/>
+</launch>

@@ -1,0 +1,19 @@
+<launch>
+  <param name="use_sim_time" value="false" />
+
+  <arg name="map_name" default="xunhang_map.yaml" />
+
+  <node name="map_server" pkg="map_server" type="map_server" args="$(find robot_slam)/maps/$(arg map_name)"/>
+
+  <include file="$(find robot_slam)/launch/include/move_base.launch.xml" />
+
+  <include file="$(find robot_slam)/launch/include/amcl.launch.xml" />
+  <!-- 语音识别节点 -->
+  <node name="speech_recognition_node" pkg="robot_slam" type="speech_recognition_node.py" output="screen" />
+  
+  <!-- 语音合成节点 -->
+  <node name="tts_node" pkg="robot_slam" type="tts_node.py" output="screen" />
+  
+
+  
+</launch>

@@ -1,0 +1,11 @@
+<launch>
+  <!-- 包含原有的核心组件 -->
+  <include file="$(find abot_bringup)/launch/model.launch"/>
+  <include file="$(find abot_bringup)/launch/rplidar.launch"/>
+  
+  <!-- 启动激光雷达测试节点 -->
+  <node name="lidar_debug_node" pkg="abot_bringup" type="test_radar.py" output="screen">
+    <param name="debug_mode" value="true" />
+  </node>
+  
+</launch>

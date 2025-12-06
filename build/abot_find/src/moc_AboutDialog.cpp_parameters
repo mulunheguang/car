@@ -1,0 +1,12 @@
+-I/home/abot/ws/devel/include
+-DROS_BUILD_SHARED_LIBS=1
+-DROS_BUILD_SHARED_LIBS=1
+-DPROJECT_PREFIX="find_object"
+-DPROJECT_VERSION="0.6.4"
+-DPROJECT_NAME="abot_find"
+-DQT_NO_KEYWORDS
+-DROS_PACKAGE_NAME="abot_find"
+-DROSCONSOLE_BACKEND_LOG4CXX
+-o
+/home/abot/ws/build/abot_find/src/moc_AboutDialog.cpp
+/home/abot/ws/src/abot_find/src/AboutDialog.h
